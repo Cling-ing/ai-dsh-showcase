@@ -9,5 +9,5 @@
   "repo": "https://github.com/Cling-ing/Questionnaire-SCAN.git",
   "date": "2026-12-03",
   "summary": "面向教育研究的纸质问卷扫描、智能识别、人工校对与结构化数据导出插件。",
-  "consent": false
+  "consent": true
 }
